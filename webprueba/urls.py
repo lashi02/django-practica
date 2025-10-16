@@ -20,5 +20,5 @@ from django.urls import path, include
 urlpatterns = [
     #APP core
     path('admin/', admin.site.urls),
-    path('', include('core.urls')),
+    path('', include('core.urls')), #namespace se usa para diferenciar urls de distintas apps
 ]
