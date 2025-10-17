@@ -38,6 +38,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'core',
+    'services',
+
 ]
 
 MIDDLEWARE = [
@@ -62,6 +64,8 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
+                # expose MEDIA_URL in templates esto me lo iso la IA, buscar despues para lo q es
+                'django.template.context_processors.media',
             ],
         },
     },
@@ -125,6 +129,12 @@ STATICFILES_DIRS = [
 # Where collectstatic will collect files for production
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 ##hasta aqui
+
+# Media files (user uploaded)
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media' #esto es nuevo es lo mismo que lo de abajo pero mas moderno
+#MEDIA_ROOT = os.path.join(BASE_DIR, 'media') LO MISMO PERO MAS VIEJO
+
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
