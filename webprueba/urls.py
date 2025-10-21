@@ -26,6 +26,9 @@ urlpatterns = [
     #APP service
     path('services/', include('services.urls')),
 
+    #APP contact
+    path('contact/', include('contact.urls')),
+
     # APP admin por default
     path('admin/', admin.site.urls),
 ]
