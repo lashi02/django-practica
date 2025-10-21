@@ -5,7 +5,7 @@ app_name = 'core'
 
 urlpatterns = [
     path('', views.home, name='home'),
-    path('services/', views.services, name='services'),
+    #path('services/', views.services, name='services'), # Me lo lleve para la aplicacion de services
     path('visit/', views.visit, name='visit'),
     path('contact/', views.contact, name='contact'),
     path('blog/', views.blog, name='blog'),

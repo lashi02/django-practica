@@ -21,8 +21,13 @@ from django.conf.urls.static import static
 
 urlpatterns = [
     #APP core
-    path('admin/', admin.site.urls),
     path('', include('core.urls')), #namespace se usa para diferenciar urls de distintas apps
+    
+    #APP service
+    path('services/', include('services.urls')),
+
+    # APP admin por default
+    path('admin/', admin.site.urls),
 ]
 
 if settings.DEBUG:
