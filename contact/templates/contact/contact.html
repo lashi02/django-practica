@@ -7,9 +7,10 @@
     <img class="w-100" src="{% static 'core/img/contact-img.jpg' %}" alt="">
     <div class="row contacto justify-content-center">
         <div class="col-12 col-lg-8">
-            <h2 class="titulo">Comenta tu Openion</h2>
+            <h2 class="titulo">Comenta tu Opinion</h2>
             <!-- Formulario de contacto -->
-            <form>
+            <form action="" method="POST">
+                {% csrf_token %}
                 
                 <div class="form-group">
                     <div class="input-group">
@@ -20,9 +21,6 @@
                     <div class="input-group">
                         {{form.mail}}  <!--llenando el formulario con el input mail -->
                     </div>
-                    <ul class="errorlist">
-                        <li>El email no es correcto.</li>
-                    </ul>
                 </div>
                 <div class="form-group">
                     <div class="input-group">
