@@ -29,6 +29,9 @@ urlpatterns = [
     #APP contact
     path('contact/', include('contact.urls')),
 
+    #APP blog
+    path('blog/', include('blog.urls')),
+
     # APP admin por default
     path('admin/', admin.site.urls),
 ]

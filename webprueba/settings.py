@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'core',
     'services.apps.ServicesConfig',
     'contact.apps.ContactConfig',
+    'blog.apps.BlogConfig',
 
 ]
 
