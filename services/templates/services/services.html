@@ -9,7 +9,7 @@
 			<h3>{{ service.title }}</h3>
 			<h4>{{ service.subtitle }}</h4>
 		</div>
-		<img src="{% static 'core/img/foond2-img.jpg' %}" class="card-img-top" alt="..."> -->
+		<img src="{{service.image.url}}" class="card-img-top" alt="...">
 		
 		<div class="card-body">
 			<p class="card-text">{{ service.content }}</p>
